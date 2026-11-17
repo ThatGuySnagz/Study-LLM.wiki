@@ -1,2 +1,2 @@
-# Welcome to the Study-LLM wiki!
+## Welcome to the Study-LLM wiki!
 
